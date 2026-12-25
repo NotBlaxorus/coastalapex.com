@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Server Add-ons • Coastal Apex Ventures</title>
+  <meta name="description" content="Lifetime server add-ons for DXRP, Sci-Fi RP and SCPRP. Choose Coastal's Logs or Coastal's Whitelist." />
+  <meta name="theme-color" content="#0b1220" />
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Coastal Apex Ventures home">
+        <img src="assets/img/logo.png" alt="Coastal Apex Ventures logo" class="brand-mark" />
+        <span class="brand-name">Coastal Apex Ventures</span>
+      </a>
+
+      <nav class="nav" data-nav id="site-nav">
+        <a href="ventures.html">Ventures</a>
+        <a class="active" aria-current="page" href="addons.html">Add-ons</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a class="nav-cta" href="contact.html#inquiry">Partner</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch to light theme" title="Switch to light theme" aria-pressed="false">
+          <span class="icon" aria-hidden="true">◐</span>
+        </button>
+        <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="Open menu" title="Menu" aria-controls="site-nav" aria-expanded="false">
+          <span class="icon" aria-hidden="true">☰</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container store">
+    <header class="page-hero">
+      <p class="eyebrow">Coastal Apex / Roleplay</p>
+      <h1>Server add-ons</h1>
+      <p class="lead">One lifetime license per product. Use it on one server at a time and switch between supported games.</p>
+    </header>
+
+    <p id="availability" class="card">Coming soon. These add-ons require a small license helper on the server. DXRP also requires portal registration.</p><section id="receipt" class="card" hidden aria-labelledby="receipt-title">
+      <h2 id="receipt-title">Your license</h2>
+      <p role="status" id="claim-status"></p>
+      <button class="btn" id="retry" hidden>Retry claim</button>
+      <div id="key-panel" hidden>
+        <label><span>Private license key</span><input id="license" type="password" readonly autocomplete="off" /></label>
+        <div class="venture-actions">
+          <button class="btn" id="reveal">Show key</button>
+          <button class="btn btn-primary" id="copy">Copy key</button>
+        </div>
+        <p role="status" id="copy-status">Save your key securely before leaving this page. Keep it private.</p>
+      </div>
+    </section>
+
+    <div class="products">
+      <form class="venture-card" id="clogs" aria-labelledby="clogs-title">
+        <div class="venture-top">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>
+          <span class="status status-live">cLogs</span>
+        </div>
+        <h2 id="clogs-title">Coastal's Logs</h2>
+        <p class="muted">Review server activity and trace events when a player files a report.</p>
+        <div class="price"><strong>$4.99</strong> USD · One-time payment</div>
+        <fieldset>
+          <legend>Choose your game</legend>
+          <label><input type="radio" name="game" value="dxrp" required /><span>DXRP</span></label>
+          <label><input type="radio" name="game" value="scifi" /><span>Sci-Fi RP</span></label>
+          <label><input type="radio" name="game" value="scprp" /><span>SCPRP</span></label>
+        </fieldset>
+        <button class="btn" disabled>Coming soon</button>
+        <div role="status"></div>
+      </form>
+      <form class="venture-card" id="cwhitelist" aria-labelledby="cwhitelist-title">
+        <div class="venture-top">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 3 6v5q0 7 9 11 9-4 9-11V6Z M8 12l3 3 5-6"/></svg>
+          <span class="status status-build">cWhitelist</span>
+        </div>
+        <h2 id="cwhitelist-title">Coastal's Whitelist</h2>
+        <p class="muted">Manage your whitelist and decide who can access restricted roles.</p>
+        <div class="price"><strong>$4.99</strong> USD · One-time payment</div>
+        <fieldset>
+          <legend>Choose your game</legend>
+          <label><input type="radio" name="game" value="dxrp" required /><span>DXRP</span></label>
+          <label><input type="radio" name="game" value="scifi" /><span>Sci-Fi RP</span></label>
+          <label><input type="radio" name="game" value="scprp" /><span>SCPRP</span></label>
+        </fieldset>
+        <button class="btn" disabled>Coming soon</button>
+        <div role="status"></div>
+      </form>
+    </div>
+    <p class="muted">Questions about your license? <a href="contact.html#inquiry">Contact Coastal Apex</a></p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <p>© <span data-year></span> Coastal Apex Ventures.</p>
+      <p class="muted"><a href="privacy.html">Privacy</a> • <a href="terms.html">Terms</a></p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/addons.js"></script>
+</body>
+</html>
